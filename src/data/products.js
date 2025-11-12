@@ -2,6 +2,7 @@ import PC from "../assets/PC.jpg"
 import toyota from "../assets/toyota.jpg" 
 import computer from "../assets/computer.jpg"
 import cls from "../assets/cls.jpg"
+import phone from "../assets/phone.jpg"
 export const PRODUCTS= [
    {
     id : 1,
@@ -26,6 +27,12 @@ export const PRODUCTS= [
     productName : "cls",
     price : 28000000,
     productImage : cls
+   },
+         {
+    id : 5,
+    productName : "phone",
+    price : 28000000,
+    productImage : phone
    },
    
 ]
