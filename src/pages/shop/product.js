@@ -1,5 +1,6 @@
 const product =(props)=>{
     const {id, productName, productImage, price} =props.data;
+    
     return (
         <dive className="col-2 container">
             <img src={productImage} className="w-75 h-25 rounded-4"/>
