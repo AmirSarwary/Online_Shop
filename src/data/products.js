@@ -3,7 +3,7 @@ import toyota from "../assets/toyota.jpg"
 import computer from "../assets/computer.jpg"
 import cls from "../assets/cls.jpg"
 import phone from "../assets/phone.jpg"
-export const PRODUCTS= [
+export const PRODUCTS =[
    {
     id : 1,
     productName : "PC",
