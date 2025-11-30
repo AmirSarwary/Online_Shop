@@ -16,11 +16,14 @@ export const ShopContextProvider =(props)=>{
     }
     const removeFromCart =(itemId) =>{
             setCartItems(cartItems.map ((i)=>{
-                if(i.id ===itemId)
+                if(i.id ===itemId){
                     return {...i , count : i.count=== 0? 0: i.count-1}
-                    else return
-            }))
-    }
+             } else {
+                return i;
+             }
+                 
+            }));
+    };
     const contextValue = {cartItems, addToCart , removeFromCart}
     return <shopContext.Provider value={contextValue}>{props.children}</shopContext.Provider>
       
